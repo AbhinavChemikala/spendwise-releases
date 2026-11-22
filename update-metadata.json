@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v171",
-    "versionNumber": 171,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v171/app-release.apk",
-    "downloadSizeBytes": 188734452,
-    "releaseNotes": "💳 Beautiful authentic bank card gradients and unified account branding! ✨\n🪄 1-Tap 'Draft from Month' to auto-discover your cards, bank accounts, and FASTags! 🚗\n🎯 Intelligent automatic resolution for all new transactions without lifting a finger! ⚡\n🛡️ Safe historical month cleaner with real-time change previews! 🔍\n🎨 Sleek, compact AMOLED-harmonized design built for effortless money tracking! 🌟",
-    "publishedAt": "2026-10-21",
-    "sha256": "176e34febb56cd72e61d434026ed024a980cf170866b99b984c695ec01cf0e7f"
+    "tagName": "v172",
+    "versionNumber": 172,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/app-release.apk",
+    "downloadSizeBytes": 188750836,
+    "releaseNotes": "📍 Locations captured for SMS and email transactions now stay with the\nreview through app restarts and appear when the transaction is confirmed.\n\n✉️ Spark Mail previews now route SBI card activity to the right source,\nincluding alerts in expanded notifications.",
+    "publishedAt": "2026-11-22",
+    "sha256": "724a25b3415951f77bed0f662fb4261ea141e8ed24cf64f8489bf6a3f5a1abc4"
   },
   "releases": [
+    {
+      "tagName": "v172",
+      "versionNumber": 172,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/app-release.apk",
+      "downloadSizeBytes": 188750836,
+      "releaseNotes": "📍 Locations captured for SMS and email transactions now stay with the\nreview through app restarts and appear when the transaction is confirmed.\n\n✉️ Spark Mail previews now route SBI card activity to the right source,\nincluding alerts in expanded notifications.",
+      "publishedAt": "2026-11-22",
+      "sha256": "724a25b3415951f77bed0f662fb4261ea141e8ed24cf64f8489bf6a3f5a1abc4"
+    },
     {
       "tagName": "v171",
       "versionNumber": 171,
@@ -89,18 +98,30 @@
       "releaseNotes": "✨ SpendWise now rests the AI status indicator while the queue is idle and releases the loaded model after a quiet minute. 🧠📉",
       "publishedAt": "2026-10-17",
       "sha256": "03168ee905daf32c01fe4938cf45e0e7c14af2ae9dc70403246d9fffa59cd1ea"
-    },
-    {
-      "tagName": "v162",
-      "versionNumber": 162,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v162/app-release.apk",
-      "downloadSizeBytes": 187898732,
-      "releaseNotes": "✨ Keep Settings tidy with a dedicated Local AI usage view.\n📊 Browse run outcomes, timing, and memory details together.",
-      "publishedAt": "2026-10-16",
-      "sha256": "9b4a2be10880cc35d629b8fa70d9f4cb37935890cfa132857e993cf541dcfac7"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 171,
+      "toVersion": 172,
+      "size": 1186090,
+      "sha256": "b1331068af1fd7cb3d7dcb75f0d3af44a2cabcb2fa7665931e8e697ed3b063f2",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/patch_v171_to_v172.patch"
+    },
+    {
+      "fromVersion": 170,
+      "toVersion": 172,
+      "size": 1961939,
+      "sha256": "d9925e234404cfc644e75c8df915393e950af552ba125c087a593efc835f93b6",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/patch_v170_to_v172.patch"
+    },
+    {
+      "fromVersion": 169,
+      "toVersion": 172,
+      "size": 1980274,
+      "sha256": "d5037cc33e2388997b8a48ca43c29496d33ff49c1a0b5a95cc2174369a70a203",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/patch_v169_to_v172.patch"
+    },
     {
       "fromVersion": 170,
       "toVersion": 171,

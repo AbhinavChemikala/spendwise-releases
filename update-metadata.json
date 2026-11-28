@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v173",
-    "versionNumber": 173,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/app-release.apk",
-    "downloadSizeBytes": 188832756,
-    "releaseNotes": "🗂️ Filter Activity by any bucket. Saved icons and colors make it easy to spot the right one, and you can clear the filter in one tap.\n\n📊 See what changed in your spending or income. Compare periods, see which categories and merchants drove the difference, and open the transactions behind it.\n\n🔍 See how much a single big purchase affected your spending comparison without changing your records.",
+    "tagName": "v174",
+    "versionNumber": 174,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/app-release.apk",
+    "downloadSizeBytes": 188849140,
+    "releaseNotes": "🗂️ Choose **None** in the Activity bucket picker to see transactions without a bucket. Combine it with Expenses, Income, or your other filters to find what you need.",
     "publishedAt": "2026-11-28",
-    "sha256": "a9d0b928863aaa11d61f1796b90f94d2f981730b32ab1c4e2b8a88457d9cd8a2"
+    "sha256": "b4cdb0f847996da5d3a8f409eb4b6b98ff9b1fa6be845d41dded6123edb1a59d"
   },
   "releases": [
+    {
+      "tagName": "v174",
+      "versionNumber": 174,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/app-release.apk",
+      "downloadSizeBytes": 188849140,
+      "releaseNotes": "🗂️ Choose **None** in the Activity bucket picker to see transactions without a bucket. Combine it with Expenses, Income, or your other filters to find what you need.",
+      "publishedAt": "2026-11-28",
+      "sha256": "b4cdb0f847996da5d3a8f409eb4b6b98ff9b1fa6be845d41dded6123edb1a59d"
+    },
     {
       "tagName": "v173",
       "versionNumber": 173,
@@ -89,18 +98,30 @@
       "releaseNotes": "⚡ Run the same on-device model check across both backends.\n📊 See load and inference times before choosing how Local AI runs.",
       "publishedAt": "2026-10-17",
       "sha256": "8e5c586f22087a32e38b0767f2dc61b2365c132e0f0feaf47a1da11ed7284ba2"
-    },
-    {
-      "tagName": "v164",
-      "versionNumber": 164,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v164/app-release.apk",
-      "downloadSizeBytes": 187947952,
-      "releaseNotes": "🚀 Test your selected model before starting a task. 🛡️ Keep your CPU fallback and personal data protected.",
-      "publishedAt": "2026-10-17",
-      "sha256": "c5935b8afd5a949754b8eb1845c5af2a3352ec6ada726b2d41f98d764a4e3450"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 173,
+      "toVersion": 174,
+      "size": 1138322,
+      "sha256": "2b87054886ed314a9fca38c05243c83dc1c8d649ec96e5a973a7b61e5c5b69d1",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/patch_v173_to_v174.patch"
+    },
+    {
+      "fromVersion": 172,
+      "toVersion": 174,
+      "size": 1786889,
+      "sha256": "de78ec7f2cb73c190b5759f85edcf26223a8df7bd34066b14feee283aa613523",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/patch_v172_to_v174.patch"
+    },
+    {
+      "fromVersion": 171,
+      "toVersion": 174,
+      "size": 1820030,
+      "sha256": "be2573d15962cd864678d138ff6d5020bf5a509836c7ee4587270e3151a1e3fa",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/patch_v171_to_v174.patch"
+    },
     {
       "fromVersion": 172,
       "toVersion": 173,

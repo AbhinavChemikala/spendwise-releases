@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v172",
-    "versionNumber": 172,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v172/app-release.apk",
-    "downloadSizeBytes": 188750836,
-    "releaseNotes": "📍 Locations captured for SMS and email transactions now stay with the\nreview through app restarts and appear when the transaction is confirmed.\n\n✉️ Spark Mail previews now route SBI card activity to the right source,\nincluding alerts in expanded notifications.",
-    "publishedAt": "2026-11-22",
-    "sha256": "724a25b3415951f77bed0f662fb4261ea141e8ed24cf64f8489bf6a3f5a1abc4"
+    "tagName": "v173",
+    "versionNumber": 173,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/app-release.apk",
+    "downloadSizeBytes": 188832756,
+    "releaseNotes": "🗂️ Filter Activity by any bucket. Saved icons and colors make it easy to spot the right one, and you can clear the filter in one tap.\n\n📊 See what changed in your spending or income. Compare periods, see which categories and merchants drove the difference, and open the transactions behind it.\n\n🔍 See how much a single big purchase affected your spending comparison without changing your records.",
+    "publishedAt": "2026-11-28",
+    "sha256": "a9d0b928863aaa11d61f1796b90f94d2f981730b32ab1c4e2b8a88457d9cd8a2"
   },
   "releases": [
+    {
+      "tagName": "v173",
+      "versionNumber": 173,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/app-release.apk",
+      "downloadSizeBytes": 188832756,
+      "releaseNotes": "🗂️ Filter Activity by any bucket. Saved icons and colors make it easy to spot the right one, and you can clear the filter in one tap.\n\n📊 See what changed in your spending or income. Compare periods, see which categories and merchants drove the difference, and open the transactions behind it.\n\n🔍 See how much a single big purchase affected your spending comparison without changing your records.",
+      "publishedAt": "2026-11-28",
+      "sha256": "a9d0b928863aaa11d61f1796b90f94d2f981730b32ab1c4e2b8a88457d9cd8a2"
+    },
     {
       "tagName": "v172",
       "versionNumber": 172,
@@ -89,18 +98,30 @@
       "releaseNotes": "🚀 Test your selected model before starting a task. 🛡️ Keep your CPU fallback and personal data protected.",
       "publishedAt": "2026-10-17",
       "sha256": "c5935b8afd5a949754b8eb1845c5af2a3352ec6ada726b2d41f98d764a4e3450"
-    },
-    {
-      "tagName": "v163",
-      "versionNumber": 163,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v163/app-release.apk",
-      "downloadSizeBytes": 187915116,
-      "releaseNotes": "✨ SpendWise now rests the AI status indicator while the queue is idle and releases the loaded model after a quiet minute. 🧠📉",
-      "publishedAt": "2026-10-17",
-      "sha256": "03168ee905daf32c01fe4938cf45e0e7c14af2ae9dc70403246d9fffa59cd1ea"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 172,
+      "toVersion": 173,
+      "size": 1763532,
+      "sha256": "ef0f9219027ff5a501948333c5ce019926240891056f6a11d18af49ef4abe265",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/patch_v172_to_v173.patch"
+    },
+    {
+      "fromVersion": 171,
+      "toVersion": 173,
+      "size": 1815665,
+      "sha256": "341aee3d14fe0f2a86fdaeb32480f6ab8bacf22b6bd79153bbf547d633806c80",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/patch_v171_to_v173.patch"
+    },
+    {
+      "fromVersion": 170,
+      "toVersion": 173,
+      "size": 2103196,
+      "sha256": "7ab1010f29dc4bc2d866eb2b2f176f9bb2ff020e90285073a86f2d534bd0b756",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v173/patch_v170_to_v173.patch"
+    },
     {
       "fromVersion": 171,
       "toVersion": 172,

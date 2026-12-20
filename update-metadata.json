@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v174",
-    "versionNumber": 174,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v174/app-release.apk",
-    "downloadSizeBytes": 188849140,
-    "releaseNotes": "🗂️ Choose **None** in the Activity bucket picker to see transactions without a bucket. Combine it with Expenses, Income, or your other filters to find what you need.",
-    "publishedAt": "2026-11-28",
-    "sha256": "b4cdb0f847996da5d3a8f409eb4b6b98ff9b1fa6be845d41dded6123edb1a59d"
+    "tagName": "v175",
+    "versionNumber": 175,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/app-release.apk",
+    "downloadSizeBytes": 185342652,
+    "releaseNotes": "📱 Keep the downloaded Gemma 4 E4B model available offline with an improved CPU fallback.\n\n🔍 Make it easier to diagnose when local AI cannot start on a phone.",
+    "publishedAt": "2026-12-20",
+    "sha256": "05c25b8db304e3835cd2485d89f2200b88cce584017d50b2f7770b63b11269ae"
   },
   "releases": [
+    {
+      "tagName": "v175",
+      "versionNumber": 175,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/app-release.apk",
+      "downloadSizeBytes": 185342652,
+      "releaseNotes": "📱 Keep the downloaded Gemma 4 E4B model available offline with an improved CPU fallback.\n\n🔍 Make it easier to diagnose when local AI cannot start on a phone.",
+      "publishedAt": "2026-12-20",
+      "sha256": "05c25b8db304e3835cd2485d89f2200b88cce584017d50b2f7770b63b11269ae"
+    },
     {
       "tagName": "v174",
       "versionNumber": 174,
@@ -89,18 +98,30 @@
       "releaseNotes": "📊 See what takes space at a glance. 🧹 Reclaim room with clearer, safer cleanup controls.",
       "publishedAt": "2026-10-17",
       "sha256": "9d4a61a74ea6a52b768f8a6b7575b9d95569098b3c484f66e60b56c8b441931b"
-    },
-    {
-      "tagName": "v165",
-      "versionNumber": 165,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v165/app-release.apk",
-      "downloadSizeBytes": 187947952,
-      "releaseNotes": "⚡ Run the same on-device model check across both backends.\n📊 See load and inference times before choosing how Local AI runs.",
-      "publishedAt": "2026-10-17",
-      "sha256": "8e5c586f22087a32e38b0767f2dc61b2365c132e0f0feaf47a1da11ed7284ba2"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 174,
+      "toVersion": 175,
+      "size": 19912211,
+      "sha256": "cb2196b801360edcdecd0657270f0a387e1e82a8516acdefb4434535288d6df3",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/patch_v174_to_v175.patch"
+    },
+    {
+      "fromVersion": 173,
+      "toVersion": 175,
+      "size": 20107940,
+      "sha256": "d3daf34a55754df898d0918dadb2ace2d68fb6ab22f20381718a51c854e5105d",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/patch_v173_to_v175.patch"
+    },
+    {
+      "fromVersion": 172,
+      "toVersion": 175,
+      "size": 20518512,
+      "sha256": "f63f22eafe2d830440cf099aaea9bf9763382a026c79acc05261f9b95fbbfb81",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/patch_v172_to_v175.patch"
+    },
     {
       "fromVersion": 173,
       "toVersion": 174,

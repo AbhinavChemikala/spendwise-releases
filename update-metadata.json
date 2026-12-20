@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v175",
-    "versionNumber": 175,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v175/app-release.apk",
-    "downloadSizeBytes": 185342652,
-    "releaseNotes": "📱 Keep the downloaded Gemma 4 E4B model available offline with an improved CPU fallback.\n\n🔍 Make it easier to diagnose when local AI cannot start on a phone.",
+    "tagName": "v176",
+    "versionNumber": 176,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/app-release.apk",
+    "downloadSizeBytes": 188308160,
+    "releaseNotes": "📱 Improve offline model compatibility and check that every new E4B download is complete before installing it.\n\n🔍 Copy detailed results when an on-device AI test fails.",
     "publishedAt": "2026-12-20",
-    "sha256": "05c25b8db304e3835cd2485d89f2200b88cce584017d50b2f7770b63b11269ae"
+    "sha256": "6d0ed73d63632a67ed7cb4e6f7b7dc9e13858f1d375c15d3ad6545653c24059f"
   },
   "releases": [
+    {
+      "tagName": "v176",
+      "versionNumber": 176,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/app-release.apk",
+      "downloadSizeBytes": 188308160,
+      "releaseNotes": "📱 Improve offline model compatibility and check that every new E4B download is complete before installing it.\n\n🔍 Copy detailed results when an on-device AI test fails.",
+      "publishedAt": "2026-12-20",
+      "sha256": "6d0ed73d63632a67ed7cb4e6f7b7dc9e13858f1d375c15d3ad6545653c24059f"
+    },
     {
       "tagName": "v175",
       "versionNumber": 175,
@@ -89,18 +98,30 @@
       "releaseNotes": "✨ Bring recognized Indian and international brands into transaction lists, with personal brand registration and registry-only matching.\\n🧾 Share polished transaction receipts as images, with location details when available.",
       "publishedAt": "2026-10-20",
       "sha256": "3d74ed78534b8b88114a9968634fbc370e5795c50074c422ad51699cba833e1b"
-    },
-    {
-      "tagName": "v166",
-      "versionNumber": 166,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v166/app-release.apk",
-      "downloadSizeBytes": 188013488,
-      "releaseNotes": "📊 See what takes space at a glance. 🧹 Reclaim room with clearer, safer cleanup controls.",
-      "publishedAt": "2026-10-17",
-      "sha256": "9d4a61a74ea6a52b768f8a6b7575b9d95569098b3c484f66e60b56c8b441931b"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 175,
+      "toVersion": 176,
+      "size": 20373693,
+      "sha256": "669d3668206da87b70c0155b525ed6fb16d6a522b4093fa102c4f3ce6a50aba0",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/patch_v175_to_v176.patch"
+    },
+    {
+      "fromVersion": 174,
+      "toVersion": 176,
+      "size": 26681799,
+      "sha256": "fcc08f07179062b27e446433fc253c103152b0875521936eccc759364742ae75",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/patch_v174_to_v176.patch"
+    },
+    {
+      "fromVersion": 173,
+      "toVersion": 176,
+      "size": 26723648,
+      "sha256": "4b56cb06bfa32d21cc842743c97d756d781590c48237a1e4f4e4cd913822772b",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/patch_v173_to_v176.patch"
+    },
     {
       "fromVersion": 174,
       "toVersion": 175,

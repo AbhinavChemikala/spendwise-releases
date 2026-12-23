@@ -1,14 +1,23 @@
 {
   "latest": {
-    "tagName": "v176",
-    "versionNumber": 176,
-    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v176/app-release.apk",
-    "downloadSizeBytes": 188308160,
-    "releaseNotes": "📱 Improve offline model compatibility and check that every new E4B download is complete before installing it.\n\n🔍 Copy detailed results when an on-device AI test fails.",
-    "publishedAt": "2026-12-20",
-    "sha256": "6d0ed73d63632a67ed7cb4e6f7b7dc9e13858f1d375c15d3ad6545653c24059f"
+    "tagName": "v177",
+    "versionNumber": 177,
+    "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v177/app-release.apk",
+    "downloadSizeBytes": 189079462,
+    "releaseNotes": "❄️ Choose Arctic Liquid Glass or Arctic AMOLED in Settings → App Theme Engine.\n💳 See spending and income at a glance with refreshed cards, charts and transaction lists.\n🌊 Glide between tabs with a floating dock that makes room as you scroll.\n🔎 Filter AI Review by Added, Review, Rejected or Duplicate and tap AI to check your queue.",
+    "publishedAt": "2026-12-23",
+    "sha256": "240665585e623dfadadda009faa69e067c9ffb4cfc42cd3f37adc621369bd8d6"
   },
   "releases": [
+    {
+      "tagName": "v177",
+      "versionNumber": 177,
+      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v177/app-release.apk",
+      "downloadSizeBytes": 189079462,
+      "releaseNotes": "❄️ Choose Arctic Liquid Glass or Arctic AMOLED in Settings → App Theme Engine.\n💳 See spending and income at a glance with refreshed cards, charts and transaction lists.\n🌊 Glide between tabs with a floating dock that makes room as you scroll.\n🔎 Filter AI Review by Added, Review, Rejected or Duplicate and tap AI to check your queue.",
+      "publishedAt": "2026-12-23",
+      "sha256": "240665585e623dfadadda009faa69e067c9ffb4cfc42cd3f37adc621369bd8d6"
+    },
     {
       "tagName": "v176",
       "versionNumber": 176,
@@ -89,18 +98,30 @@
       "releaseNotes": "📄 Save detailed spending reports as PDFs for any selected period.\n📊 Explore filterable Excel workbooks with clear totals and category insights.",
       "publishedAt": "2026-10-20",
       "sha256": "45d87888a19460a26ca40a5cdfd384ab8f006daf270ff15639bfe9f4a263e7c4"
-    },
-    {
-      "tagName": "v167",
-      "versionNumber": 167,
-      "downloadUrl": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v167/app-release.apk",
-      "downloadSizeBytes": 188357620,
-      "releaseNotes": "✨ Bring recognized Indian and international brands into transaction lists, with personal brand registration and registry-only matching.\\n🧾 Share polished transaction receipts as images, with location details when available.",
-      "publishedAt": "2026-10-20",
-      "sha256": "3d74ed78534b8b88114a9968634fbc370e5795c50074c422ad51699cba833e1b"
     }
   ],
   "patches": [
+    {
+      "fromVersion": 176,
+      "toVersion": 177,
+      "size": 4903497,
+      "sha256": "8c46a795d8c21b92ec22b64c5bd174a707d40f69dafaff5dcc1cef0a46cde9e7",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v177/patch_v176_to_v177.patch"
+    },
+    {
+      "fromVersion": 175,
+      "toVersion": 177,
+      "size": 22064580,
+      "sha256": "19d1beb190835f97e602c527de8e87c0734ef75b1d5afdcba7919d114725a90e",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v177/patch_v175_to_v177.patch"
+    },
+    {
+      "fromVersion": 174,
+      "toVersion": 177,
+      "size": 27494584,
+      "sha256": "97a62b3040358d2e718227a367a28b5237daa87fe7b7d8248198d8ca197b0ca6",
+      "url": "https://github.com/AbhinavChemikala/spendwise-releases/releases/download/v177/patch_v174_to_v177.patch"
+    },
     {
       "fromVersion": 175,
       "toVersion": 176,
